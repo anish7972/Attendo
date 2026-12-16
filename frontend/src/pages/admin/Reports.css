@@ -1,0 +1,65 @@
+.btn-secondary {
+    background-color: #64748b;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.btn-secondary:hover {
+    background-color: #475569;
+}
+
+.print-header {
+    display: none;
+    text-align: center;
+    color: #333;
+}
+
+@media print {
+    body * {
+        visibility: hidden;
+    }
+    
+    .reports-container {
+        margin: 0;
+        padding: 0;
+    }
+
+    .no-print {
+        display: none !important;
+    }
+    
+    .printable-area, .printable-area *, .print-header, .print-header * {
+        visibility: visible;
+    }
+    
+    .print-header {
+        display: block;
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+    }
+
+    .printable-area {
+        position: absolute;
+        top: 150px;
+        left: 0;
+        width: 100%;
+        box-shadow: none !important;
+    }
+    
+    table {
+        border: 1px solid #ddd;
+    }
+    
+    th, td {
+        border: 1px solid #ddd;
+    }
+}

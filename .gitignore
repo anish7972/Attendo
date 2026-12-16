@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Builds & distributions
+build/
+dist/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Temporary & OS files
+tmp/
+temp/
+.DS_Store
+Thumbs.db
+
+# Database backups containing private data
+*.bak
+*.dump
+*.sql.gz
+database/backups/
+database/*.dump.sql
+database/*backup*.sql
+
+# IDE
+.vscode/
+.idea/
